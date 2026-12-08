@@ -17,7 +17,7 @@
 ## Print da tabela do Banco de dados onde armazena os usuários
 <img width="200" height="103" alt="image" src="https://github.com/user-attachments/assets/8c310e42-8646-499e-8297-816a46dd576c" />
  #
-<img width="1415" height="96" alt="image" src="https://github.com/user-attachments/assets/330d797f-79ac-4391-b5c9-7e3c761fb8df" />
+<img width="716" height="63" alt="image" src="https://github.com/user-attachments/assets/bfde35e8-9365-4e05-9de3-8f37146ad4f0" />
 
 
 
